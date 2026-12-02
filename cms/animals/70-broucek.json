@@ -1,0 +1,18 @@
+{
+  "shortDescription": "Jednooký pirát s bílou náprsenkou.",
+  "longDescription": "Brouček byl jedním ze čtyř koťátek, která Terka objevila polomrtvá v Novém Bydžově. Měl zalepené a zhnisané oči a infekce byla rychlejší než veškerá lékařská péče. Jedna oční bulva mu praskla a nebylo ji už jak očičko zachránit. \\\n\\\nOperace v narkóze u tak podvyživeného a drobného koťátka byla velkým rizikem, ale Brouček ji stejně jako Bleška a Chroustík statečně zvládl. Teď se z toho zotavuje po svém: s pořádným apetitem, chutí k šarvátkám i mazlení se sourozenci a velkou touhou užít si život na plné pecky.",
+  "gender": "sameček",
+  "color": "mourek s bílou náprsenkou",
+  "name": "Brouček",
+  "sortOrder": 2,
+  "gallery": [
+    "/images/uploads/whatsapp-image-2026-11-22-at-22.13.51-1-.webp",
+    "/images/uploads/whatsapp-image-2026-11-22-at-22.11.04-2-.webp"
+  ],
+  "breed": "kočka evropská",
+  "id": "70",
+  "image": "/images/uploads/broucek.webp",
+  "species": "kočka",
+  "ageCategory": "Mladý",
+  "category": "nove-prijati"
+}
