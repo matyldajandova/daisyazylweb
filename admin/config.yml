@@ -248,6 +248,61 @@ collections:
                 widget: "string"
                 required: false
 
+  - name: "podpora"
+    label: "Podpora"
+    label_singular: "Podpora"
+    format: "json"
+    editor:
+      preview: false
+    files:
+      - name: "support-data"
+        label: "Karty podpory"
+        file: "cms/support.json"
+        fields:
+          - label: "Karty"
+            name: "cards"
+            widget: "list"
+            summary: "{{fields.url}}"
+            hint: "Nejvíc dvě karty. Pořadí v seznamu je pořadí na webu. Platformu zvolíte při přidání karty. Když kartu smažete, na webu zmizí. Jedna karta se roztáhne na celou šířku."
+            min: 0
+            max: 2
+            types:
+              - label: "Darujme"
+                name: "darujme"
+                widget: "object"
+                summary: "{{fields.url}}"
+                fields:
+                  - label: "Odkaz na kampaň"
+                    name: "url"
+                    widget: "string"
+                    hint: "Adresa kampaně v prohlížeči, například https://www.darujme.cz/bezpecna-zahrada-pro-kocicky. Není to kód widgetu."
+                  - label: "Token widgetu"
+                    name: "token"
+                    widget: "string"
+                    hint: "V administraci Darujme otevřete widget a kód pro web. Token je řetězec v uvozovkách, například rn9gdz75a9ff350s."
+              - label: "Donio"
+                name: "donio"
+                widget: "object"
+                summary: "{{fields.url}}"
+                fields:
+                  - label: "Odkaz na sbírku"
+                    name: "url"
+                    widget: "string"
+                    hint: "Veřejný odkaz na sbírku, který chodí e-mailem. Bez části widget2, například https://donio.cz/sance-na-novy-zivot-pro-kocky."
+                  - label: "Adresa widgetu"
+                    name: "widgetUrl"
+                    widget: "string"
+                    hint: "V Donio u sbírky vezměte kód pro vložení na web. Do tohoto pole patří jen adresa z iframe, ve tvaru https://donio.cz/widget2/číslo."
+              - label: "Znesnáze21"
+                name: "znesnaze"
+                widget: "object"
+                summary: "{{fields.url}}"
+                fields:
+                  - label: "Odkaz na sbírku"
+                    name: "url"
+                    widget: "string"
+                    hint: "Odkaz na sbírku z e-mailu, ve tvaru https://www.znesnaze21.cz/sbirka/…. Konec /darovat se ořízne. Embed nevkládejte, průběh a název se vezmou ze stránky."
+
   - name: "vyrocni-zpravy"
     label: "Výroční zprávy"
     label_singular: "Výroční zpráva"

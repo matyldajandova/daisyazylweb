@@ -1,3 +1,17 @@
+# Dva sloty podpory
+
+## Plan
+
+- [x] `cms/support.json` se dvěma kartami: Darujme beze změny, vánoční Znesnáze21
+- [x] Kolekce Podpora v Decapu, nejvýš dvě karty, typy Darujme, Donio a Znesnáze21
+- [x] Šablona vykreslí jen platné karty, jedna karta přes celou šířku
+- [x] `/api/znesnaze` bere adresu jen z uložených karet
+- [x] Ověřit v prohlížeči desktop a 390 px
+
+## Review
+
+Ve Vercelu to nejde. V administraci jsou nejvýš dvě karty a platforma se volí při přidání. Ukončená sbírka je pryč. Vánoční karta ukazuje 40 013 Kč z 121 000 Kč, 33 %, 53 dnů, 75 dárců a Přispět vede na `/darovat`. Stará adresa i cizí doména na API vrací 400. Jedna karta má 1280 px jako mřížka. Na 390 px jsou karty pod sebou a Darujme iframe 291 px v 307 px embedu. Donio iframe `widget2/43522` má šířku vnitřku karty, cizí adresa se do stránky nedostane. Dlaždice pod kartami zůstaly.
+
 # Mobile widget card alignment
 
 ## Plan

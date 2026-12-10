@@ -43,98 +43,112 @@
           </div>
 
           <!-- Donation platform widgets -->
+          {% if support.cards.length %}
           <div class="margin-bottom margin-xlarge">
             <div class="support-widgets-grid">
-
+              {% for card in support.cards %}
               <div class="cta39_card support-widget-card">
-                <div class="cta39_card-content support-widget-content">
+                <div class="cta39_card-content support-widget-content"{% if card.type == "znesnaze" %} data-znesnaze-widget data-znesnaze-url="{{ card.url }}"{% endif %}>
                   <div class="margin-bottom margin-xsmall">
-                    <h3 class="heading-style-h4">Darujme.cz</h3>
+                    <h3 class="heading-style-h4">{{ card.heading }}</h3>
                   </div>
+                  {% if card.type == "darujme" %}
                   <p class="text-size-medium text-color-green">
-                    Přispějte na kampaň <a href="https://www.darujme.cz/bezpecna-zahrada-pro-kocicky" target="_blank" rel="noopener noreferrer" class="support-widget-link">Bezpečná zahrada pro kočičky</a>.
+                    Přispějte na kampaň <a href="{{ card.url }}" target="_blank" rel="noopener noreferrer" class="support-widget-link">{{ card.linkLabel }}</a>.
                   </p>
                   <div class="support-widget-embed support-widget-embed--darujme">
-                    <div data-darujme-widget-token="rn9gdz75a9ff350s"></div>
-                    <script type="text/javascript">
-                      +function(w,d,s,u,a,b){w['DarujmeObject']=u;w[u]=w[u]||function(){(w[u].q=w[u].q||[]).push(arguments)};a=d.createElement(s);b=d.getElementsByTagName(s)[0];a.async=1;a.src="https://www.darujme.cz/assets/scripts/widget.js";b.parentNode.insertBefore(a,b)}(window,document,'script','Darujme');
-                      Darujme(1,"rn9gdz75a9ff350s",'render',"https://www.darujme.cz/widget?token=rn9gdz75a9ff350s","270px");
-                    </script>
+                    <div data-darujme-widget-token="{{ card.token }}"></div>
                   </div>
-                </div>
-                <img src="images/Subtract.svg" loading="lazy" alt="" class="cta-corner" />
-              </div>
-
-              <div class="cta39_card support-widget-card">
-                <div class="cta39_card-content support-widget-content">
-                  <div class="margin-bottom margin-xsmall">
-                    <h3 class="heading-style-h4">Znesnáze21</h3>
-                  </div>
+                  {% elsif card.type == "donio" %}
                   <p class="text-size-medium text-color-green">
-                    Přispějte na sbírku <a href="https://www.znesnaze21.cz/sbirka/specialni-krmivo-pro-marody-z-daisy-azylu" target="_blank" rel="noopener noreferrer" class="support-widget-link">Speciální krmivo pro marody z Daisy azylu</a>.
+                    Přispějte na sbírku <a href="{{ card.url }}" target="_blank" rel="noopener noreferrer" class="support-widget-link">{{ card.linkLabel }}</a>.
                   </p>
-                  <div class="support-widget-embed support-widget-embed--znesnaze" data-znesnaze-widget>
-                    <div class="znesnaze-stats"{% if not znesnaze %} hidden{% endif %}>
-                      <p class="znesnaze-raised" data-znesnaze="raised">{% if znesnaze %}{{ znesnaze.raisedLabel }}{% endif %}</p>
+                  <div class="support-widget-embed support-widget-embed--donio">
+                    <iframe src="{{ card.widgetUrl }}" width="100%" height="600" title="Sbírka Daisy Azyl na Donio" loading="lazy"></iframe>
+                  </div>
+                  {% elsif card.type == "znesnaze" %}
+                  <p class="text-size-medium text-color-green">
+                    Přispějte na sbírku <a href="{{ card.url }}" target="_blank" rel="noopener noreferrer" class="support-widget-link" data-znesnaze="title">{{ card.linkLabel }}</a>.
+                  </p>
+                  <div class="support-widget-embed support-widget-embed--znesnaze">
+                    <div class="znesnaze-stats"{% if not card.campaign %} hidden{% endif %}>
+                      <p class="znesnaze-raised" data-znesnaze="raised">{% if card.campaign %}{{ card.campaign.raisedLabel }}{% endif %}</p>
                       <p class="znesnaze-goal">
-                        <span data-znesnaze="goal">{% if znesnaze %}{{ znesnaze.goalLabel }}{% endif %}</span>
-                        <span data-znesnaze="percent">{% if znesnaze and znesnaze.percent != none %} / {{ znesnaze.percent }}&nbsp;%{% endif %}</span>
+                        <span data-znesnaze="goal">{% if card.campaign %}{{ card.campaign.goalLabel }}{% endif %}</span>
+                        <span data-znesnaze="percent">{% if card.campaign and card.campaign.percent != none %} / {{ card.campaign.percent }}&nbsp;%{% endif %}</span>
                       </p>
                       <div
                         class="znesnaze-bar"
                         role="progressbar"
                         aria-valuemin="0"
                         aria-valuemax="100"
-                        aria-valuenow="{{ znesnaze.percent if znesnaze and znesnaze.percent != none else 0 }}"
+                        aria-valuenow="{{ card.campaign.percent if card.campaign and card.campaign.percent != none else 0 }}"
                         aria-label="Vybraná částka sbírky"
                       >
-                        <span data-znesnaze="bar" style="width: {{ znesnaze.percent if znesnaze and znesnaze.percent != none else 0 }}%"></span>
+                        <span data-znesnaze="bar" style="width: {{ card.campaign.percent if card.campaign and card.campaign.percent != none else 0 }}%"></span>
                       </div>
                       <p class="znesnaze-meta">
-                        <span data-znesnaze="days">{% if znesnaze %}{{ znesnaze.daysLabel }}{% endif %}</span>
-                        <span data-znesnaze="donors">{% if znesnaze %}{{ znesnaze.donorsLabel }}{% endif %}</span>
+                        <span data-znesnaze="days">{% if card.campaign %}{{ card.campaign.daysLabel }}{% endif %}</span>
+                        <span data-znesnaze="donors">{% if card.campaign %}{{ card.campaign.donorsLabel }}{% endif %}</span>
                       </p>
                     </div>
-                    <a class="button w-button znesnaze-donate" href="https://www.znesnaze21.cz/sbirka/specialni-krmivo-pro-marody-z-daisy-azylu/darovat" target="_blank" rel="noopener noreferrer">Přispět</a>
+                    <a class="button w-button znesnaze-donate" href="{{ card.donateUrl }}" target="_blank" rel="noopener noreferrer">Přispět</a>
                   </div>
-                  <script>
-                    (function () {
-                      var root = document.querySelector("[data-znesnaze-widget]");
-                      if (!root) return;
-                      function text(name, value) {
-                        var el = root.querySelector('[data-znesnaze="' + name + '"]');
-                        if (el) el.textContent = value || "";
-                      }
-                      fetch("/api/znesnaze")
-                        .then(function (res) {
-                          if (!res.ok) throw new Error("widget");
-                          return res.json();
-                        })
-                        .then(function (data) {
-                          if (!data || !data.raisedLabel) return;
-                          var stats = root.querySelector(".znesnaze-stats");
-                          if (stats) stats.hidden = false;
-                          text("raised", data.raisedLabel);
-                          text("goal", data.goalLabel);
-                          text("percent", data.percent != null ? " / " + data.percent + "\u00a0%" : "");
-                          text("days", data.daysLabel);
-                          text("donors", data.donorsLabel);
-                          var bar = root.querySelector("[data-znesnaze='bar']");
-                          var track = root.querySelector(".znesnaze-bar");
-                          var pct = Number(data.percent);
-                          if (!Number.isFinite(pct)) pct = 0;
-                          if (bar) bar.style.width = pct + "%";
-                          if (track) track.setAttribute("aria-valuenow", String(pct));
-                        })
-                        .catch(function () {});
-                    })();
-                  </script>
+                  {% endif %}
                 </div>
                 <img src="images/Subtract.svg" loading="lazy" alt="" class="cta-corner" />
               </div>
-
+              {% endfor %}
             </div>
           </div>
+          <script>
+            (function () {
+              var nodes = document.querySelectorAll("[data-darujme-widget-token]");
+              if (!nodes.length) return;
+              +function(w,d,s,u,a,b){w['DarujmeObject']=u;w[u]=w[u]||function(){(w[u].q=w[u].q||[]).push(arguments)};a=d.createElement(s);b=d.getElementsByTagName(s)[0];a.async=1;a.src="https://www.darujme.cz/assets/scripts/widget.js";b.parentNode.insertBefore(a,b)}(window,document,'script','Darujme');
+              nodes.forEach(function (node) {
+                var token = node.getAttribute("data-darujme-widget-token");
+                if (!token) return;
+                Darujme(1, token, "render", "https://www.darujme.cz/widget?token=" + encodeURIComponent(token), "270px");
+              });
+            })();
+          </script>
+          <script>
+            (function () {
+              document.querySelectorAll("[data-znesnaze-widget]").forEach(function (root) {
+                var campaignUrl = root.getAttribute("data-znesnaze-url");
+                if (!campaignUrl) return;
+                function text(name, value) {
+                  var el = root.querySelector('[data-znesnaze="' + name + '"]');
+                  if (el) el.textContent = value || "";
+                }
+                fetch("/api/znesnaze?url=" + encodeURIComponent(campaignUrl))
+                  .then(function (res) {
+                    if (!res.ok) throw new Error("widget");
+                    return res.json();
+                  })
+                  .then(function (data) {
+                    if (!data || !data.raisedLabel) return;
+                    if (data.title) text("title", data.title);
+                    var stats = root.querySelector(".znesnaze-stats");
+                    if (stats) stats.hidden = false;
+                    text("raised", data.raisedLabel);
+                    text("goal", data.goalLabel);
+                    text("percent", data.percent != null ? " / " + data.percent + "\u00a0%" : "");
+                    text("days", data.daysLabel);
+                    text("donors", data.donorsLabel);
+                    var bar = root.querySelector("[data-znesnaze='bar']");
+                    var track = root.querySelector(".znesnaze-bar");
+                    var pct = Number(data.percent);
+                    if (!Number.isFinite(pct)) pct = 0;
+                    if (bar) bar.style.width = pct + "%";
+                    if (track) track.setAttribute("aria-valuenow", String(pct));
+                  })
+                  .catch(function () {});
+              });
+            })();
+          </script>
+          {% endif %}
 
           <!-- Six support method cards -->
           <div class="support-methods-grid">

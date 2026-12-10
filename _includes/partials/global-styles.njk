@@ -354,6 +354,10 @@
         align-items: stretch;
       }
 
+      .support-widgets-grid:has(> :only-child) {
+        grid-template-columns: 1fr;
+      }
+
       .support-widget-card {
         grid-template-columns: 1fr;
         overflow: hidden;
@@ -400,6 +404,19 @@
       .support-widget-embed--darujme [data-darujme-widget-token] {
         width: 270px;
         max-width: 100%;
+      }
+
+      .support-widget-embed--donio {
+        padding: 0.5rem;
+      }
+
+      .support-widget-embed--donio iframe {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: 600px;
+        border: 0;
+        border-radius: 8px;
       }
 
       .support-widget-embed--znesnaze {

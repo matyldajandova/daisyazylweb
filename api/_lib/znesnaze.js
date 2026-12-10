@@ -1,5 +1,5 @@
-const CAMPAIGN_URL = 'https://www.znesnaze21.cz/sbirka/specialni-krmivo-pro-marody-z-daisy-azylu';
-const DONATE_URL = `${CAMPAIGN_URL}/darovat`;
+/* eslint-env node */
+const { normalizeZnesnazeUrl } = require('./support-cards');
 
 function clean(value) {
   return String(value || '')
@@ -13,8 +13,10 @@ function clean(value) {
     .trim();
 }
 
-function parseZnesnazeHtml(html) {
+function parseZnesnazeHtml(html, campaignUrl) {
   if (!html || typeof html !== 'string') return null;
+  const url = normalizeZnesnazeUrl(campaignUrl);
+  if (!url) return null;
 
   const decoded = html.replace(/&nbsp;/gi, ' ').replace(/&#160;/gi, ' ');
   const raisedMatch = decoded.match(/Vybráno\s+([\d\s]+)\s*Kč/i);
@@ -30,19 +32,21 @@ function parseZnesnazeHtml(html) {
   if (!raised && percent == null) return null;
 
   return {
-    title: titleMatch ? clean(titleMatch[1]) : 'Speciální krmivo pro marody z Daisy azylu',
+    title: titleMatch ? clean(titleMatch[1]) : '',
     raisedLabel: raised ? `Vybráno ${raised} Kč` : '',
     goalLabel: goal ? `z ${goal} Kč` : '',
     percent: Number.isFinite(percent) ? percent : null,
     daysLabel: daysMatch ? clean(daysMatch[1]) : '',
     donorsLabel: donorsMatch ? clean(donorsMatch[1]) : '',
-    url: CAMPAIGN_URL,
-    donateUrl: DONATE_URL,
+    url,
+    donateUrl: `${url}/darovat`,
   };
 }
 
-async function fetchCampaign() {
-  const response = await fetch(CAMPAIGN_URL, {
+async function fetchCampaign(campaignUrl) {
+  const url = normalizeZnesnazeUrl(campaignUrl);
+  if (!url) throw new Error('Znesnáze URL invalid');
+  const response = await fetch(url, {
     headers: {
       Accept: 'text/html',
       'User-Agent': 'DaisyAzylWeb/1.0 (+https://daisyazyl.cz)',
@@ -52,14 +56,12 @@ async function fetchCampaign() {
   if (!response.ok) {
     throw new Error(`Znesnáze ${response.status}`);
   }
-  const parsed = parseZnesnazeHtml(await response.text());
+  const parsed = parseZnesnazeHtml(await response.text(), url);
   if (!parsed) throw new Error('Znesnáze parse failed');
   return parsed;
 }
 
 module.exports = {
-  CAMPAIGN_URL,
-  DONATE_URL,
   parseZnesnazeHtml,
   fetchCampaign,
 };

@@ -12,18 +12,8 @@ module.exports = function (eleventyConfig) {
       async function znesnazeWidget(req, res, next) {
         const url = req.url || '';
         if (!url.startsWith('/api/znesnaze')) return next();
-        try {
-          const { fetchCampaign } = require('./api/_lib/znesnaze');
-          const data = await fetchCampaign();
-          res.statusCode = 200;
-          res.setHeader('Content-Type', 'application/json; charset=utf-8');
-          res.setHeader('Cache-Control', 'public, max-age=300');
-          res.end(JSON.stringify(data));
-        } catch {
-          res.statusCode = 502;
-          res.setHeader('Content-Type', 'application/json; charset=utf-8');
-          res.end(JSON.stringify({ error: 'unavailable' }));
-        }
+        const { respond } = require('./api/znesnaze');
+        await respond(url, res);
       },
     ],
   });
