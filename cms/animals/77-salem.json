@@ -5,6 +5,7 @@
   "origin": "Sklad v Poděbradech",
   "name": "Salem",
   "ageText": "cca 1 měsíc",
+  "sortOrder": 6,
   "id": "77",
   "image": "/images/uploads/cernobile-kote-v-ruce.webp",
   "species": "kočka",
