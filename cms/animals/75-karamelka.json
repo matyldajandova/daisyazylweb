@@ -6,6 +6,7 @@
   "origin": "Nový Bydžov",
   "name": "Karamelka",
   "ageText": "kotě",
+  "sortOrder": 5,
   "id": "75",
   "image": "/images/uploads/tri-kotatka-na-mekke-posteli.webp",
   "species": "kočka",
