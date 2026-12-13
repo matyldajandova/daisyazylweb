@@ -1,7 +1,7 @@
 {
   "panleukopeniaTest": "Negativní",
-  "shortDescription": "Mistryně útěků a úniků s přezdívkami Copperfieldka a Houdini :)\nHledá společný domov se svým bráškou Vrabečekem. \n",
-  "longDescription": "Jedno ze čtyř mourovatých koťátek od Anežky. Sýkorka je drobounká a měli jsme v azylu opravdu co dělat, abychom ji udrželi s ostatními v ubikaci - žbrdlinky jsou tak daleko od sebe, že jimi prťavá, ale čiperná Sýkorka prolezla a producírovala se okolo :) Byl to opravdu oříšek ubikaci utěsnit proti jejím únikům. \\\n\\\nSýkorka nyní v dočasné péči čeká na svou novou rodinu a trvalý domov. Je to děsná čiperka, vleze úplně všude, je to zvídavá akrobatka. Takže opravdu hledáme bezpečný domov pouze uvnitř bez volného přístupu ven (žádný plot by pro ni nebyl překážkou).\n\nDomov hledá společně se svým bráškou Vrabečkem, protože jsou na sebe emocionálně hodně fixovaní.",
+  "shortDescription": "Mistryně útěků s přezdívkami Copperfieldka a Houdini :) Zvídavá akrobatka hledá bezpečný domov uvnitř.",
+  "longDescription": "Sýkorka je jedno ze čtyř mourovatých koťátek, o která se starala kojná kočička Anežka. V azylu jsme měli opravdu co dělat, abychom ji udrželi s ostatními v ubikaci. Byla tak drobounká, že prolezla mezi žbrdlinkami a producírovala se okolo :) Byl to pořádný oříšek utěsnit ubikaci proti jejím únikům.\n\nTeď v dočasné péči čeká na svou novou rodinu. Je to pořád stejná čiperka a zvídavá akrobatka, která vleze úplně všude. Hledáme pro ni bezpečný domov pouze uvnitř, bez volného přístupu ven. Žádný plot by pro ni nebyl překážkou.\n\nSýkorka je plně očkovaná. S bráškou Vrabečkem se během dospívání osamostatnili, takže do nového domova může odejít i samostatně.",
   "gender": "samička",
   "color": "mourovatá",
   "suitableWithDogs": true,
@@ -11,6 +11,7 @@
   "name": "Sýkorka ",
   "suitableWithChildren": true,
   "sortOrder": 1,
+  "secondVaccination": true,
   "gallery": [
     "/images/uploads/sykorka-3.webp",
     "/images/uploads/whatsapp-image-2026-10-21-at-12.32.40.webp",
