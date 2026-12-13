@@ -1,7 +1,7 @@
 {
   "panleukopeniaTest": "Negativní",
-  "shortDescription": "Jako malinký prodělal silnou kalicivirózu. A zvítězil nad ní! \nDomov hledá společně se svou sestřičkou Sýkorkou.",
-  "longDescription": "Vrabeček je jedním z koťátek kočičky Anežky ze Svémyslic. Narodil se ještě na skládce, ale brzy po narození byl spolu s maminkou a sourozenci zachráněn. Bohužel u něj po pár týdnech propukla silná kaliciviróza. Měl plnou tlamičku boláků a nemohl ani přijímat potravu. Na veterinární klinice Veplace nám ale Vrabečka doslova zachránili. Hodně mu pomohla laserová terapie. Velmi rychle se z kalicivirózy otřepal. \\\n\\\nNyní už je to krásný zdravý, plně očkovaný kocourek, který vyhlíží nový domov :) Hledáme pro něho rodinu, která by přijala koťátka dvě, Vrabečka i Sýkorku. Tihle dva jsou na sebe emocionálně fixovaní a tvoří skvěle sehranou dvojku.",
+  "shortDescription": "Jako malinký prodělal silnou kalicivirózu. A zvítězil nad ní! Dnes už může do nového domova vyrazit i samostatně.",
+  "longDescription": "Vrabeček pochází ze Svémyslic. Narodil se na skládce, ale brzy po narození se spolu se sourozenci dostal do bezpečí. Starala se o něj kojná kočička Anežka. Bohužel u něj po pár týdnech propukla silná kaliciviróza. Měl plnou tlamičku boláků a nemohl ani přijímat potravu. Na veterinární klinice Veplace nám ale Vrabečka doslova zachránili. Hodně mu pomohla laserová terapie. Velmi rychle se z kalicivirózy otřepal.\n\nNyní už je to krásný, zdravý a plně očkovaný kocourek, který vyhlíží nový domov :) Se sestřičkou Sýkorkou se během dospívání osamostatnili, takže Vrabeček může do nové rodiny odejít i samostatně.",
   "gender": "sameček",
   "color": "mourek",
   "fivTest": "Negativní",
@@ -10,7 +10,7 @@
   "name": "Vrabeček ",
   "suitableWithChildren": true,
   "sortOrder": 2,
-  "secondVaccination": false,
+  "secondVaccination": true,
   "gallery": [
     "/images/uploads/vrabecek-1.webp",
     "/images/uploads/vrabecek-3.webp",
