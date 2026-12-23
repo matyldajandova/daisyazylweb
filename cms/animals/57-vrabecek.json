@@ -1,7 +1,7 @@
 {
   "panleukopeniaTest": "Negativní",
   "shortDescription": "Jako malinký překonal těžkou kalicivirózu. Teď ho můžete potkat (a adoptovat) v první adopční kočičí kavárně v ČR - kavárně Pelíšek v Brně.",
-  "longDescription": "Vrabeček pochází ze Svémyslic. Narodil se na skládce, ale brzy po narození se spolu se sourozenci dostal do bezpečí. Starala se o něj kojná kočička Anežka. Bohužel u něj po pár týdnech propukla silná kaliciviróza. Měl plnou tlamičku boláků a nemohl ani přijímat potravu. Na veterinární klinice Veplace nám ale Vrabečka doslova zachránili. Hodně mu pomohla laserová terapie. Velmi rychle se z kalicivirózy otřepal.\n\nNyní už je to krásný, zdravý a plně očkovaný kocourek, který vyhlíží nový domov :)\n\nVrabečka teď najdete v adopční kočičí kavárně Pelíšek v Brně. Přijďte se s ním seznámit. Třeba si právě u vás najde svůj domov! Se sestřičkou Sýkorkou už se osamostatnili, takže si ho v Pelíšku můžete adoptovat i samostatně.",
+  "longDescription": "Vrabeček pochází ze Svémyslic. Narodil se na skládce, ale brzy po narození se spolu se sourozenci dostal do bezpečí. Starala se o něj kojná kočička Anežka. Bohužel u něj po pár týdnech propukla silná kaliciviróza. Měl plnou tlamičku boláků a nemohl ani přijímat potravu. Na veterinární klinice Veplace nám ale Vrabečka doslova zachránili. Hodně mu pomohla laserová terapie. Velmi rychle se z kalicivirózy otřepal.\n\nNyní už je to krásný, zdravý a plně očkovaný kocourek, který vyhlíží nový domov :)\n\nVrabečka teď najdete v adopční kočičí kavárně Pelíšek v Brně. Přijďte se s ním seznámit. Třeba si právě u vás najde svůj domov! Se sestřičkou Sýkorkou už se osamostatnili, takže si ho v Pelíšku můžete adoptovat i samostatně.\n\nAKTUALIZACE 23. 12. 2026\nVrabečku náš milý, v Kočičí kavárně ses opravdu moc neohřál, během pár dní jsi šel do adopce! To je skvělé, přejeme ti krásný a spokojený život v nové rodině. ",
   "gender": "sameček",
   "color": "mourek",
   "fivTest": "Negativní",
@@ -9,7 +9,7 @@
   "suitableWithCats": true,
   "name": "Vrabeček ",
   "suitableWithChildren": true,
-  "sortOrder": 2,
+  "sortOrder": 1,
   "secondVaccination": true,
   "gallery": [
     "/images/uploads/vrabecek-1.webp",
@@ -30,5 +30,5 @@
   "felvTest": "Negativní",
   "species": "kočka",
   "ageCategory": "Kotě",
-  "category": "hledaji-domov"
+  "category": "nasli-domov"
 }
