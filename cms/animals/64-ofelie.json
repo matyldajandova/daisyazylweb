@@ -5,9 +5,12 @@
   "color": "černá",
   "name": "Ofélie",
   "sortOrder": 7,
+  "gallery": [
+    "/images/uploads/ofelie.webp"
+  ],
   "breed": "kočka evropská",
   "id": "64",
-  "image": "/images/uploads/whatsapp-image-2026-10-23-at-18.50.43.webp",
+  "image": "/images/uploads/whatsapp-image-2026-12-24-at-12.43.03.webp",
   "species": "kočka",
   "ageCategory": "Kotě",
   "category": "hledaji-domov"
