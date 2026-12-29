@@ -1,10 +1,10 @@
 {
-  "shortDescription": "Tato princezna je již v rezervaci :)",
-  "longDescription": "Luna je sladká holčička s černým kožíškem. Je to koťátko od maminky Nefinky. Spolu se svým bratříčkem Siriem tráví své dětství v láskyplné domácí dočasné péči u Jitušky a Radka, kde Nefinka s koťátky dostává veškerou potřebnou péči (včetně léčby FIP u maminky).\n\nLuna má svůj domov již předem domluvený a je tedy v rezervaci. Do nové rodiny odcestuje poté, co dovrší věk tří měsíců, a to po 9. 12. 2026.",
+  "shortDescription": "Luna už si užívá svůj domov a rodinu :)",
+  "longDescription": "Luna je sladká holčička s černým kožíškem. Je to koťátko od maminky Nefinky. Spolu se svým bratříčkem Siriem tráví své dětství v láskyplné domácí dočasné péči u Jitušky a Radka, kde Nefinka s koťátky dostává veškerou potřebnou péči (včetně léčby FIP u maminky).\n\nLuna má svůj domov již předem domluvený a je tedy v rezervaci. Do nové rodiny odcestuje poté, co dovrší věk tří měsíců, a to po 9. 12. 2026.\n\nAKTUALIZACE 29.12. 2026\nLuna odjela pár dní po Štědrém dni do svého domluveného domova. Spokojenost je podle fotek, které nám chodí, na obou stranách :) Přejeme mnoho krásných společných let :)",
   "gender": "samička",
   "color": "černá",
   "name": "Luna",
-  "sortOrder": 10,
+  "sortOrder": 3,
   "gallery": [
     "/images/uploads/whatsapp-image-2026-11-16-at-11.08.25-4-.webp",
     "/images/uploads/whatsapp-image-2026-11-16-at-11.08.26.webp",
@@ -15,5 +15,5 @@
   "image": "/images/uploads/whatsapp-image-2026-11-16-at-11.08.25-2-.webp",
   "species": "kočka",
   "ageCategory": "Kotě",
-  "category": "nove-prijati"
+  "category": "nasli-domov"
 }
