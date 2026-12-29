@@ -6,6 +6,9 @@
   "origin": "Nový Bydžov",
   "name": "Merlin",
   "ageText": "kotě",
+  "gallery": [
+    "/images/uploads/merlin-bez-rusive-predni-tyce.webp"
+  ],
   "id": "80",
   "image": "/images/uploads/merlin.webp",
   "species": "kočka",
